@@ -14,9 +14,9 @@ I build full-stack web apps with Python (Django, Flask), JavaScript and React, R
 |---|---|
 | **Languages** | Python, JavaScript |
 | **Frontend** | React JS, HTML5, CSS3, Responsive Design |
-| **Backend** | Django, Flask, REST APIs, Node.js (basic) |
+| **Backend** | Django, Flask, REST APIs,SOAP APIS(BASIC) Node.js (basic) |
 | **Databases** | PostgreSQL, MySQL, MongoDB, SQLite, SQL |
-| **Tools** | Git, GitHub, Postman |
+| **Tools** | Git, GitHub, Postman Docker(Basic Knowledge) |
 | **AI & Automation** | Gemini API, LangChain, Ollama, Prompt Engineering, n8n, Webhooks |
 
 ---
